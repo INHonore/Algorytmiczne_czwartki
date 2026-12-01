@@ -1,4 +1,3 @@
-#include <asm-generic/errno.h>
 #include <bits/stdc++.h>
 
 int main() {
